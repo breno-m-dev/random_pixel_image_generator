@@ -1,9 +1,10 @@
 
 
 import random_pixel_image_generator
+from random_pixel_image_generator import Color
 
-WIDTH = 1920
-HEIGHT = 1080
+WIDTH = 300
+HEIGHT = 255
 
 def main():
     """
@@ -16,9 +17,20 @@ def main():
     )
     #image_gen.liney_image()
     #image_gen.complete_random()
-    image_gen.walk_image(1, (255,125,0,200) )
-    image_gen.save_image("aoba")
+    #my_color = Color()
+    #my_color.diferent_random_color(my_color.get_color_tuple())
+  
+   # for i in my
+    background = Color(255,50,10,200)
+    image_gen.walk_image(5, background )
+    image_gen.save_image("aoba2")
+    # for i in range(50):
+    #     print(image_gen.generate_step())
+    # print(image_gen.is_coord_limit((0,0)))
+    # print(image_gen.is_coord_limit((WIDTH,0)) )
+    # print(image_gen.is_coord_limit((0,HEIGHT)) )
+    # print(image_gen.is_coord_limit((WIDTH,HEIGHT)) )
+    # print(image_gen.is_coord_limit((123,1)) )
     
-
 if __name__ == "__main__":
     main()
