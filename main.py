@@ -14,9 +14,11 @@ def main():
     image_gen = random_pixel_image_generator.ImageGenerator(
         WIDTH, HEIGHT
     )
-    image_gen.liney_image()
+    #image_gen.liney_image()
+    #image_gen.complete_random()
+    image_gen.walk_image(1, (255,125,0,200) )
     image_gen.save_image("aoba")
-
+    
 
 if __name__ == "__main__":
     main()
