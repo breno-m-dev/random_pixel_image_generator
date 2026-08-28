@@ -21,9 +21,10 @@ def main():
     #my_color.diferent_random_color(my_color.get_color_tuple())
   
    # for i in my
-    background = Color(255,50,10,200)
-    image_gen.walk_image(5, background )
-    image_gen.save_image("aoba2")
+    background = Color(200,50,70,200)
+    background.random_color()
+    image_gen.walk_image(100, background )
+    image_gen.save_image("aoba6")
     # for i in range(50):
     #     print(image_gen.generate_step())
     # print(image_gen.is_coord_limit((0,0)))
